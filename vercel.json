@@ -4,6 +4,10 @@
     {
       "source": "/",
       "destination": "/HTML/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/HTML/$1"
     }
   ]
 }
